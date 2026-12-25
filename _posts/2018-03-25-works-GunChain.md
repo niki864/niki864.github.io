@@ -5,7 +5,7 @@ excerpt: A conceptual proof-of-work blockchain network in Python for transparent
 categories: works
 stack: Python
 repo: https://github.com/niki864/ChainGun
-background-image: guns.jpg
+background-image: chain-gun.svg
 tags:
   - Python
   - Flask

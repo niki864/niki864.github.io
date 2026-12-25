@@ -1,0 +1,12 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cryptocurrency Tweet Sentiment histogram diagram">
+  <rect width="640" height="400" fill="#141417"/>
+  <line x1="56" y1="306" x2="584" y2="306" stroke="#2c2c34" stroke-width="1.3"/>
+  <rect x="96" y="250" width="44" height="56" rx="4" fill="#c23b41" opacity="0.82"/>
+  <rect x="166" y="208" width="44" height="98" rx="4" fill="#3a3a44"/>
+  <rect x="236" y="136" width="44" height="170" rx="4" fill="#7c7c86"/>
+  <rect x="306" y="116" width="44" height="190" rx="4" fill="#c9a84c"/>
+  <rect x="376" y="176" width="44" height="130" rx="4" fill="#a0a0aa"/>
+  <rect x="446" y="228" width="44" height="78" rx="4" fill="#3a3a44"/>
+  <rect x="516" y="264" width="44" height="42" rx="4" fill="#2c2c34"/>
+  <text x="56" y="54" fill="#8e8e98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.8">NLP SENTIMENT · BTC / ETH / LTC</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Volatility Analysis of Bitcoin diagram">
+  <rect width="640" height="400" fill="#141417"/>
+  <path d="M56 220 Q160 144 268 206 T480 166 T584 186" fill="none" stroke="#3a3a44" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M56 286 Q160 232 268 274 T480 246 T584 260" fill="none" stroke="#3a3a44" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <polyline points="56,256 128,240 200,202 262,250 328,176 394,228 454,126 520,210 584,196" fill="none" stroke="#c9a84c" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="454" cy="126" r="12" fill="#c23b41" opacity="0.22"/>
+  <circle cx="454" cy="126" r="5.5" fill="#c23b41"/>
+  <circle cx="328" cy="176" r="4" fill="#c9a84c"/>
+  <text x="56" y="54" fill="#8e8e98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.8">BTC-USD · BOLLINGER BANDS &amp; VINDEX</text>
+</svg>

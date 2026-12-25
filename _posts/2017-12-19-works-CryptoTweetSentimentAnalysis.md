@@ -5,7 +5,7 @@ excerpt: Lexicon-based Twitter sentiment analysis pipeline in R evaluating BTC, 
 categories: works
 stack: R
 repo: https://github.com/niki864/CryptoTweetSentiment
-background-image: bitcoin.jpg
+background-image: crypto-sentiment.svg
 tags:
   - R
   - NLP

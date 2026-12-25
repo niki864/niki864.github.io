@@ -5,7 +5,7 @@ excerpt: Geospatial hotspot mapping and multi-year district crime trend analysis
 categories: works
 stack: R
 repo: https://github.com/niki864/BostonCrime
-background-image: bostoncrimeds.png
+background-image: boston-crime.svg
 tags:
   - R
   - ggplot2

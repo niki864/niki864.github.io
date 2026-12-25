@@ -5,7 +5,7 @@ excerpt: Technical analysis of one-year Bitcoin price volatility using Bollinger
 categories: works
 stack: R
 repo: https://github.com/niki864/VolatilityAnalysisBitcoin
-background-image: bitcoin.jpg
+background-image: bitcoin-volatility.svg
 tags:
   - R
   - TTR

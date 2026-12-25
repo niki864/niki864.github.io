@@ -5,7 +5,7 @@ excerpt: Reusable LaTeX thesis template implementing institutional typography, e
 categories: works
 stack: LaTeX
 repo: https://github.com/niki864/ThesisTemplate
-background-image: nittfulllogo.png
+background-image: thesis-template.svg
 tags:
   - LaTeX
   - Typesetting

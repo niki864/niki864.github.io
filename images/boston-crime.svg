@@ -1,0 +1,13 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Boston Crime geospatial density diagram">
+  <rect width="640" height="400" fill="#141417"/>
+  <circle cx="312" cy="214" r="122" fill="none" stroke="#282830" stroke-width="1.3"/>
+  <circle cx="312" cy="214" r="84" fill="none" stroke="#8c6d1f" stroke-width="1.3" opacity="0.65"/>
+  <circle cx="312" cy="214" r="46" fill="#c23b41" opacity="0.2"/>
+  <circle cx="312" cy="214" r="18" fill="#c23b41" opacity="0.35"/>
+  <circle cx="312" cy="214" r="7.5" fill="#c23b41"/>
+  <circle cx="422" cy="176" r="34" fill="#c9a84c" opacity="0.16"/>
+  <circle cx="422" cy="176" r="5" fill="#c9a84c"/>
+  <circle cx="212" cy="252" r="24" fill="#6e6e77" opacity="0.16"/>
+  <circle cx="212" cy="252" r="4" fill="#a0a0aa"/>
+  <text x="56" y="54" fill="#8e8e98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.8">BPD OPEN DATA · GEOSPATIAL DENSITY</text>
+</svg>

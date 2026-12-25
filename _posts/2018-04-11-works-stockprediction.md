@@ -5,7 +5,7 @@ excerpt: Binary trend forecasting for JP Morgan using financial ETF technical in
 categories: works
 stack: R
 repo: https://github.com/niki864/Simple-Stock-Predictor-xgboost-knn-
-background-image: finance.jpg
+background-image: stock-prediction.svg
 tags:
   - R
   - XGBoost
