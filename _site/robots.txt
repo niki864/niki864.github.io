@@ -1,7 +1,0 @@
-# Google Rule
-User-agent: Googlebot
-Allow: \ 
-
-User-agent: *
-Allow: \
-Sitemap: http://niki864.github.io/sitemap.xml

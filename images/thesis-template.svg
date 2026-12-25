@@ -1,0 +1,14 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NIT Trichy Thesis Template layout diagram">
+  <rect width="640" height="400" fill="#141417"/>
+  <rect x="192" y="84" width="256" height="254" rx="8" fill="#1b1b20" stroke="#36363e" stroke-width="1.4"/>
+  <rect x="228" y="120" width="120" height="9" rx="2.5" fill="#c9a84c"/>
+  <circle cx="404" cy="124" r="5" fill="#c23b41"/>
+  <rect x="228" y="150" width="184" height="5" rx="2" fill="#52525c"/>
+  <rect x="228" y="168" width="164" height="5" rx="2" fill="#52525c"/>
+  <rect x="228" y="186" width="174" height="5" rx="2" fill="#3a3a44"/>
+  <rect x="228" y="218" width="184" height="50" rx="5" fill="#141417" stroke="#2e2e36" stroke-width="1.2"/>
+  <rect x="248" y="236" width="84" height="4.5" rx="2" fill="#8c6d1f" opacity="0.8"/>
+  <rect x="248" y="248" width="132" height="4.5" rx="2" fill="#484852"/>
+  <rect x="228" y="286" width="140" height="5" rx="2" fill="#3a3a44"/>
+  <text x="56" y="54" fill="#8e8e98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.8">LATEX · ACADEMIC THESIS TYPESETTING</text>
+</svg>

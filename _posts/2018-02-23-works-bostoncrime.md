@@ -1,14 +1,15 @@
 ---
 priority: 0.7
-title: Boston Crime 
-excerpt: Analysis and mapping of crime in the Boston area
+title: Boston Crime Analysis
+excerpt: Geospatial hotspot mapping and multi-year district crime trend analysis across Boston using BPD open data.
 categories: works
-background-image: bostoncrimeds.png
+stack: R
+repo: https://github.com/niki864/BostonCrime
+background-image: boston-crime.svg
 tags:
-  - RStudio
-  - ggplot
+  - R
+  - ggplot2
   - ggmap
-  - lubridate
   - dplyr
 ---
 

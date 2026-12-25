@@ -1,40 +1,20 @@
 ---
-key: 1
-title: Portfolio
+title: Projects
 permalink: /works/
-excerpt: The portfolio&mdash;things I enjoyed creating and had fun dabbling with
-image: pic02.jpg
-background-image: pic02.jpg
+excerpt: Technical write-ups and case studies across data science, financial analytics, geospatial mapping, and software tooling.
 ---
-{%
-if site.social.linkedin-square %}
-<div class="table-wrapper">
-  <table class="alt"><tbody><tr><td style="text-align: center;">Visit my
-  <a target="_blank" href="{{ site.social.linkedin-square }}">LinkedIn profile</a></td>
-  </tr></tbody></table>
-</div>{%
-endif %}
-{%
-if site.categories.works %}
-<div class="table-wrapper">
-  <table>
-    <tbody>{%
-      include fn_groupsort_reverse.html unsorted=site.categories.works groupby='priority' sortby='date'
-%}{%  for work in sorted_list %}
-      <tr>
-        <td><b><a href="{{ work.url | prepend: site.baseurl }}">{{ work.title }}</a></b></td>
-        <td>{{ work.date | date: "%b %Y" }}</td>
-        <td>{{ work.excerpt | strip_html | truncatewords: 12 }}</td>
-        <td>
-          {% include techlist.html %}
-        </td>
-      </tr>{%
-      endfor %}
-    </tbody>
-  </table>
-</div>{%
-  if site.works_in_progress %}
-  <div class="works_inprogress">In-progress, more to come.</div>{%
-  endif %}{%
-endif
-%}
+<div class="section-header" style="margin-bottom: 2rem;">
+  <div class="filter-bar" role="group" aria-label="Filter projects by technology">
+    <button type="button" class="filter-btn is-active" id="works-filter-all" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" class="filter-btn" id="works-filter-r" data-filter="r" aria-pressed="false">R</button>
+    <button type="button" class="filter-btn" id="works-filter-python" data-filter="python" aria-pressed="false">Python</button>
+    <button type="button" class="filter-btn" id="works-filter-latex" data-filter="latex" aria-pressed="false">LaTeX</button>
+  </div>
+</div>
+
+<div class="projects-grid">
+  {% assign works = site.categories.works | sort: 'date' | reverse %}
+  {% for post in works %}
+    {% include project-card.html post=post %}
+  {% endfor %}
+</div>

@@ -1,0 +1,14 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stock Prediction With R visual diagram">
+  <rect width="640" height="400" fill="#141417"/>
+  <line x1="56" y1="312" x2="584" y2="312" stroke="#2c2c34" stroke-width="1.2"/>
+  <line x1="56" y1="234" x2="584" y2="234" stroke="#232329" stroke-width="1" stroke-dasharray="5 5"/>
+  <line x1="56" y1="156" x2="584" y2="156" stroke="#232329" stroke-width="1" stroke-dasharray="5 5"/>
+  <line x1="56" y1="78" x2="584" y2="78" stroke="#1e1e24" stroke-width="1" stroke-dasharray="5 5"/>
+  <polyline points="68,282 132,262 196,272 260,214 324,224 388,162 452,180 516,114 572,100" fill="none" stroke="#c9a84c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="68,296 132,282 196,278 260,248 324,242 388,208 452,204 516,162 572,150" fill="none" stroke="#6e6e77" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="516" cy="114" r="10" fill="#c23b41" opacity="0.22"/>
+  <circle cx="516" cy="114" r="5" fill="#c23b41"/>
+  <circle cx="388" cy="162" r="4" fill="#c9a84c"/>
+  <circle cx="260" cy="214" r="3.5" fill="#c9a84c"/>
+  <text x="56" y="54" fill="#8e8e98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.8">JPM / XLF / IYF · XGBOOST + KNN</text>
+</svg>

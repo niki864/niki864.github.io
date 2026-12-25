@@ -1,0 +1,14 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chain Gun blockchain ledger diagram">
+  <rect width="640" height="400" fill="#141417"/>
+  <line x1="194" y1="205" x2="260" y2="205" stroke="#c9a84c" stroke-width="2.2"/>
+  <line x1="380" y1="205" x2="446" y2="205" stroke="#c9a84c" stroke-width="2.2"/>
+  <rect x="74" y="149" width="120" height="112" rx="10" fill="#1c1c21" stroke="#3a3a44" stroke-width="1.5"/>
+  <rect x="260" y="149" width="120" height="112" rx="10" fill="#1c1c21" stroke="#c9a84c" stroke-width="1.75"/>
+  <rect x="446" y="149" width="120" height="112" rx="10" fill="#1c1c21" stroke="#3a3a44" stroke-width="1.5"/>
+  <circle cx="320" cy="196" r="14" fill="#c23b41" opacity="0.2"/>
+  <circle cx="320" cy="196" r="6.5" fill="#c23b41"/>
+  <text x="104" y="209" fill="#a0a0aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">BLK #01</text>
+  <text x="290" y="238" fill="#c9a84c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">BLK #02</text>
+  <text x="476" y="209" fill="#a0a0aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">BLK #03</text>
+  <text x="56" y="54" fill="#8e8e98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.8">SHA-256 · PROOF OF WORK LEDGER</text>
+</svg>

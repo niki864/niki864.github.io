@@ -1,13 +1,15 @@
 ---
 priority: 0.7
-title: Sentiment Analysis of Cryptocurrency Tweets
-excerpt: A simple sentiment analyser for tweets related to cryptocurrencies
+title: Cryptocurrency Tweet Sentiment
+excerpt: Lexicon-based Twitter sentiment analysis pipeline in R evaluating BTC, ETH, and LTC market chatter.
 categories: works
-background-image: bitcoin.jpg
+stack: R
+repo: https://github.com/niki864/CryptoTweetSentiment
+background-image: crypto-sentiment.svg
 tags:
-  - RStudio
+  - R
+  - NLP
   - TwitteR
-  - Plyr
   - ggplot2
 ---
 
