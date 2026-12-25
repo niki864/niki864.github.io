@@ -1,12 +1,15 @@
 ---
 priority: 0.7
-title: NIT - Trichy Thesis Template
-excerpt: A LaTeX template for the 2016-17 b.tech thesis 
+title: NIT Trichy Thesis Template
+excerpt: Reusable LaTeX thesis template implementing institutional typography, equation numbering, and auto-indexed figures.
 categories: works
+stack: LaTeX
+repo: https://github.com/niki864/ThesisTemplate
 background-image: nittfulllogo.png
 tags:
   - LaTeX
-  - XML
+  - Typesetting
+  - Overleaf
 ---
 
 ## Thesis Template

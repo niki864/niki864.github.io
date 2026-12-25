@@ -1,16 +1,16 @@
 ---
 priority: 0.9
-title: Stock Prediction With R 
-excerpt: Stock prediction using ETFs
+title: Stock Prediction With R
+excerpt: Binary trend forecasting for JP Morgan using financial ETF technical indicators, XGBoost, and KNN.
 categories: works
+stack: R
+repo: https://github.com/niki864/Simple-Stock-Predictor-xgboost-knn-
 background-image: finance.jpg
 tags:
-  - RStudio
+  - R
+  - XGBoost
   - quantmod
-  - timeseries
-  - xgboost
   - highcharter
-  - pysch
   - pROC
 ---
 

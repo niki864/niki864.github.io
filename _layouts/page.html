@@ -1,8 +1,17 @@
 ---
 layout: default
 ---
-  <section class="wrapper{% if page.options contains 'minihead' %} minihead{% endif %} style5">
-    <div class="inner{% if page.options contains 'fullwidth' %} fullwidth{% endif %}">
-      {{ content }}
-    </div>
-  </section>
+<header class="page-hero">
+  <div class="container">
+    <h1 class="article-title">{{ page.title }}</h1>
+    {% if page.excerpt %}
+    <p class="article-excerpt">{{ page.excerpt | strip_html | strip_newlines }}</p>
+    {% endif %}
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    {{ content }}
+  </div>
+</section>

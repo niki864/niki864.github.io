@@ -1,13 +1,16 @@
 ---
 priority: 0.7
 title: Volatility Analysis of Bitcoin
-excerpt: Technical analysis of Bitcoin prices done in R 
+excerpt: Technical analysis of one-year Bitcoin price volatility using Bollinger Bands, pctB, and a custom volatility index in R.
 categories: works
+stack: R
+repo: https://github.com/niki864/VolatilityAnalysisBitcoin
 background-image: bitcoin.jpg
 tags:
-  - RStudio
+  - R
   - TTR
   - ggplot2
+  - Time Series
 ---
 
 A technical analysis of bitcoin price history over a period of one year done in the R language utilising the TTR package. This project was done in conjunction with the course IE 6200 : Probability and Statistics for Engineers @ Northeastern University. 

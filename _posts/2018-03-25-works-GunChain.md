@@ -1,15 +1,16 @@
 ---
 priority: 0.9
-title: Chain Gun 
-excerpt: A conceptual blockchain network for gun ownership
+title: Chain Gun
+excerpt: A conceptual proof-of-work blockchain network in Python for transparent firearm ownership tracking.
 categories: works
+stack: Python
+repo: https://github.com/niki864/ChainGun
 background-image: guns.jpg
 tags:
   - Python
-  - Requests
   - Flask
-  - hashlib
-  - json
+  - Blockchain
+  - SHA-256
 ---
 
 ## ChainGun - A conceptual blockchain network for gun ownership
